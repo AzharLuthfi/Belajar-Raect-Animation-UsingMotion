@@ -1,16 +1,16 @@
+import { Component } from "react";
 import "./App.css";
-import { motion } from "motion/react";
+import Button from "./components/button";
+import HelloWorld from "./components/HelloWorld";
 
 function App() {
   return (
     <>
-      <motion.div
-        initial={{ opacity: 0, y: -50 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, ease: "easeInOut" }}
-      >
-        <h1>Hello World</h1>
-      </motion.div>
+      <HelloWorld />
+      <div className="button-group">
+        <Button>Get Started</Button>
+        <Button>Follow Me!</Button>
+      </div>
     </>
   );
 }
